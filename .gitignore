@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+.venv/
+.venv-build/
+.pyinstaller-cache/
+.pip-cache/
+build/
+dist/
+.DS_Store
+data/records.json

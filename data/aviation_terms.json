@@ -1,0 +1,258 @@
+[
+  {
+    "abbreviation": "ATC",
+    "full_form": "Air Traffic Control",
+    "meaning": "空中交通管制",
+    "explanation": "由地面管制单位提供的服务，用于组织航空器运行并维持安全、有序的空中交通。",
+    "knowledge": "常见相关表达包括 ATC clearance（管制许可）、ATC instruction（管制指令）和 contact ATC（联系管制）。许可与指令应按规定复诵确认。",
+    "source": "FAA Aeronautical Information Manual — https://www.faa.gov/air_traffic/publications/atpubs/aim_html/"
+  },
+  {
+    "abbreviation": "ATIS",
+    "full_form": "Automatic Terminal Information Service",
+    "meaning": "终端自动情报服务",
+    "explanation": "机场持续广播的例行气象和运行信息，供飞行员在联系管制前获取。",
+    "knowledge": "ATIS 信息通常以字母标识。首次联系相关管制单位时，飞行员通常报告已收到的信息代号；信息变化后会更新。",
+    "source": "FAA Pilot/Controller Glossary — https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/"
+  },
+  {
+    "abbreviation": "VFR",
+    "full_form": "Visual Flight Rules",
+    "meaning": "目视飞行规则",
+    "explanation": "以目视参考为基础的一套飞行规则；能否使用 VFR 还受空域和气象条件等要求约束。",
+    "knowledge": "常见搭配：VFR flight（目视飞行）、VFR weather minimums（VFR 气象最低标准）。VFR 与 IFR 是两种飞行规则，不等同于飞机是否安装仪表。",
+    "source": "FAA Pilot/Controller Glossary — https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/"
+  },
+  {
+    "abbreviation": "IFR",
+    "full_form": "Instrument Flight Rules",
+    "meaning": "仪表飞行规则",
+    "explanation": "依照仪表飞行规则实施的飞行，通常需要相应许可、程序和飞行员资质。",
+    "knowledge": "常见搭配：IFR flight plan（仪表飞行计划）、IFR clearance（仪表飞行许可）。IFR 飞行仍需遵守空管许可和公布程序。",
+    "source": "FAA Pilot/Controller Glossary — https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/"
+  },
+  {
+    "abbreviation": "ILS",
+    "full_form": "Instrument Landing System",
+    "meaning": "仪表着陆系统",
+    "explanation": "为仪表进近提供精密引导的系统，典型组成包括提供横向引导的航向台和提供垂直引导的下滑台。",
+    "knowledge": "常见术语：localizer（航向信标）、glide slope（下滑道）、ILS approach（ILS 进近）。不同跑道和程序的最低标准可能不同。",
+    "source": "FAA Aeronautical Information Manual — https://www.faa.gov/air_traffic/publications/atpubs/aim_html/"
+  },
+  {
+    "abbreviation": "VOR",
+    "full_form": "VHF Omnidirectional Range",
+    "meaning": "甚高频全向信标",
+    "explanation": "一种地面无线电导航设施，可为航空器提供相对于该台的方位信息。",
+    "knowledge": "VOR 径向线（radial）以磁方位从台站向外定义。DME 常与 VOR 配合提供距离信息，但两者是不同的导航测量。",
+    "source": "FAA Aeronautical Information Manual — https://www.faa.gov/air_traffic/publications/atpubs/aim_html/"
+  },
+  {
+    "abbreviation": "DME",
+    "full_form": "Distance Measuring Equipment",
+    "meaning": "测距设备",
+    "explanation": "通过机载设备与地面应答设备之间的无线电信号测量航空器至台站的斜距。",
+    "knowledge": "DME 显示的是斜距（slant range），不是地面水平距离；在航空器靠近台站且高度较高时，两者差异更明显。",
+    "source": "FAA Aeronautical Information Manual — https://www.faa.gov/air_traffic/publications/atpubs/aim_html/"
+  },
+  {
+    "abbreviation": "METAR",
+    "full_form": "Meteorological Aerodrome Report",
+    "meaning": "机场例行天气报告",
+    "explanation": "以标准格式发布的机场实况天气报告，包含观测时刻、风、能见度、天气现象、云况和气压等信息。",
+    "knowledge": "METAR 描述观测到的天气；TAF 则是机场预报。阅读 METAR 时应留意报告时间和变化组。",
+    "source": "FAA Aeronautical Information Manual — https://www.faa.gov/air_traffic/publications/atpubs/aim_html/"
+  },
+  {
+    "abbreviation": "TAF",
+    "full_form": "Terminal Aerodrome Forecast",
+    "meaning": "终端机场天气预报",
+    "explanation": "针对机场及其周边区域、在规定有效时段内发布的航空天气预报。",
+    "knowledge": "TAF 重点表达预报有效期内的预期天气变化；可与 METAR 的当前实况对照阅读。",
+    "source": "FAA Aeronautical Information Manual — https://www.faa.gov/air_traffic/publications/atpubs/aim_html/"
+  },
+  {
+    "abbreviation": "NOTAM",
+    "full_form": "Notice to Air Missions",
+    "meaning": "航空通告",
+    "explanation": "向相关人员发布可能影响飞行运行的信息，例如设施、程序或机场状态的临时变化。",
+    "knowledge": "飞行前简令中应按运行需要查阅相关 NOTAM。缩写全称在不同国家和资料版本中可能有差异，学习时注意资料来源。",
+    "source": "FAA Acronyms and Abbreviations — https://www.faa.gov/about/abbreviations"
+  },
+  {
+    "abbreviation": "PAPI",
+    "full_form": "Precision Approach Path Indicator",
+    "meaning": "精密进近航道指示灯",
+    "explanation": "设置在跑道旁、通过灯光颜色组合提示航空器相对目视下滑道位置的助航灯光系统。",
+    "knowledge": "PAPI 通常由一排灯具组成；飞行员根据红、白灯的组合判断偏高或偏低。具体灯光指示应结合机组训练和机场资料掌握。",
+    "source": "FAA Acronyms and Abbreviations — https://www.faa.gov/about/abbreviations"
+  },
+  {
+    "abbreviation": "SID",
+    "full_form": "Standard Instrument Departure",
+    "meaning": "标准仪表离场",
+    "explanation": "预先公布的仪表离场程序，用于规范从机场终端区向航路结构的过渡，并提供障碍物避让设计。",
+    "knowledge": "SID 可能包含航向、航路点、高度或速度限制。必须依据有效航图和实际 ATC clearance 执行。",
+    "source": "FAA Pilot/Controller Glossary — https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-s.html"
+  },
+  {
+    "abbreviation": "STAR",
+    "full_form": "Standard Terminal Arrival",
+    "meaning": "标准终端进场",
+    "explanation": "预先公布的进场程序，为航空器从航路结构过渡至终端区或进近程序提供导航路径。",
+    "knowledge": "STAR 上的航路点、高度或速度限制需要结合 ATC clearance 理解；收到许可不代表可以忽略未被取消的限制。",
+    "source": "FAA Pilot/Controller Glossary — https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-s.html"
+  },
+  {
+    "abbreviation": "RVSM",
+    "full_form": "Reduced Vertical Separation Minimum",
+    "meaning": "缩小垂直间隔最低标准",
+    "explanation": "在指定空域内，对符合要求的航空器采用较小垂直间隔的运行标准。",
+    "knowledge": "FAA 资料将 RVSM 空域定义为 FL290 至 FL410（含）之间，符合条件的航空器垂直间隔为 1,000 英尺。该运行需要相应批准和设备能力。",
+    "source": "FAA Pilot/Controller Glossary — https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/"
+  },
+  {
+    "abbreviation": "TCAS",
+    "full_form": "Traffic Alert and Collision Avoidance System",
+    "meaning": "交通警戒和防撞系统",
+    "explanation": "机载系统通过监视附近航空器应答机信号提供交通信息，并在符合条件时发出警戒或避让建议。",
+    "knowledge": "常见术语：TA（Traffic Advisory，交通警戒）和 RA（Resolution Advisory，决断咨询）。机组应按适用程序响应 RA。",
+    "source": "FAA Air Traffic Control — https://www.faa.gov/air_traffic/publications/atpubs/ATC/atc0102.html"
+  },
+  {
+    "abbreviation": "RAIM",
+    "full_form": "Receiver Autonomous Integrity Monitoring",
+    "meaning": "接收机自主完好性监测",
+    "explanation": "一种由民用卫星导航接收机自行监测导航信号完好性的技术。",
+    "knowledge": "RAIM 与定位精度不是同一个概念：它关注接收机能否检测导航信号是否可能不可靠。具体可用性要求取决于设备、程序和运行规则。",
+    "source": "FAA Pilot/Controller Glossary — https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/"
+  },
+  {
+    "abbreviation": "RVR",
+    "full_form": "Runway Visual Range",
+    "meaning": "跑道视程",
+    "explanation": "飞行员在跑道上或沿跑道中心线方向能够看到跑道标志或灯光的距离评估值。",
+    "knowledge": "RVR 是跑道相关的能见度指标，可能按接地区、中部或停止端报告；应按公布的运行标准和机场信息使用。",
+    "source": "FAA Acronyms and Abbreviations — https://www.faa.gov/about/abbreviations"
+  },
+  {
+    "abbreviation": "RNAV",
+    "full_form": "Area Navigation",
+    "meaning": "区域导航",
+    "explanation": "允许航空器在地面导航台覆盖范围内、机载导航设备能力范围内或两者组合范围内，沿所需航迹飞行的导航方法。",
+    "knowledge": "RNAV 是区域导航能力的通称；RNP 是包含机载性能监视与告警要求的导航规范。实际运行需满足相关规范和批准条件。",
+    "source": "FAA Aeronautical Information Manual — https://www.faa.gov/air_traffic/publications/atpubs/aim_html/"
+  },
+  {
+    "abbreviation": "RNP",
+    "full_form": "Required Navigation Performance",
+    "meaning": "所需导航性能",
+    "explanation": "对特定空域或程序所要求的导航性能规范。",
+    "knowledge": "与一般 RNAV 规范相比，RNP 还包括机载性能监视和告警能力要求；程序名称中的数值通常表示相应导航精度要求。",
+    "source": "FAA Aeronautical Information Manual — https://www.faa.gov/air_traffic/publications/atpubs/aim_html/"
+  },
+  {
+    "abbreviation": "APU",
+    "full_form": "Auxiliary Power Unit",
+    "meaning": "辅助动力装置",
+    "explanation": "装在航空器上的辅助动力设备，可在特定条件下为航空器提供电力或气源。",
+    "knowledge": "APU 常用于地面保障或发动机启动相关操作。可用状态和具体限制应以机型手册及运行程序为准。",
+    "source": "FAA Acronyms and Abbreviations — https://www.faa.gov/about/abbreviations"
+  },
+  {
+    "abbreviation": "GPWS",
+    "full_form": "Ground Proximity Warning System",
+    "meaning": "近地警告系统",
+    "explanation": "用于向机组提供接近地形或不安全高度状态警告的机载系统。",
+    "knowledge": "增强型地形告警系统常称 EGPWS 或 TAWS，可能结合地形数据库和前视功能；术语使用依机型和认证规范而异。",
+    "source": "FAA Aeronautical Information Manual — https://www.faa.gov/air_traffic/publications/atpubs/aim_html/"
+  },
+  {
+    "abbreviation": "FOD",
+    "full_form": "Foreign Object Debris",
+    "meaning": "外来物碎片；外来物损伤风险",
+    "explanation": "机场或航空器运行环境中的异物可能损伤航空器、发动机或设施；FOD 也常用于描述由异物造成的损伤。",
+    "knowledge": "机场运行中会关注跑道、滑行道和机坪的 FOD 检查与清除。词义需结合具体语境判断是异物还是异物损伤。",
+    "source": "FAA Acronyms and Abbreviations — https://www.faa.gov/about/abbreviations"
+  },
+  {
+    "abbreviation": "MEL",
+    "full_form": "Minimum Equipment List",
+    "meaning": "最低设备清单",
+    "explanation": "经批准的清单，规定特定设备失效时在满足条件和限制的情况下是否允许航空器运行。",
+    "knowledge": "MEL 不是对设备故障的通用豁免；放行需要满足清单中的维修、运行和期限要求，并遵守适用批准文件。",
+    "source": "FAA Aeronautical Information Manual — https://www.faa.gov/air_traffic/publications/atpubs/aim_html/"
+  },
+  {
+    "abbreviation": "ELT",
+    "full_form": "Emergency Locator Transmitter",
+    "meaning": "应急定位发射机",
+    "explanation": "航空器上的应急无线电发射设备，可在触发或启动后发送用于搜寻救援的信号。",
+    "knowledge": "ELT 的类型、触发方式和检查要求受设备与适用法规影响；运行前应按机型资料确认状态。",
+    "source": "FAA Acronyms and Abbreviations — https://www.faa.gov/about/abbreviations"
+  },
+  {
+    "abbreviation": "CRM",
+    "full_form": "Crew Resource Management",
+    "meaning": "机组资源管理",
+    "explanation": "通过沟通、协作、决策和资源管理等方法提升机组运行安全与效能的训练和实践。",
+    "knowledge": "CRM 强调清晰沟通、交叉检查、工作负荷管理和适当的挑战与回应；它适用于机组协作的日常运行场景。",
+    "source": "FAA Aeronautical Information Manual — https://www.faa.gov/air_traffic/publications/atpubs/aim_html/"
+  },
+  {
+    "abbreviation": "SOP",
+    "full_form": "Standard Operating Procedure",
+    "meaning": "标准操作程序",
+    "explanation": "组织或运行单位规定的标准化操作步骤和职责要求。",
+    "knowledge": "SOP 帮助机组在正常、非正常和应急场景中使用一致流程；具体步骤以运营人和机型手册为准。",
+    "source": "FAA Aeronautical Information Manual — https://www.faa.gov/air_traffic/publications/atpubs/aim_html/"
+  },
+  {
+    "abbreviation": "PIREP",
+    "full_form": "Pilot Weather Report",
+    "meaning": "飞行员天气报告",
+    "explanation": "由飞行员报告的沿途或所在位置的实际天气观测信息。",
+    "knowledge": "PIREP 可为其他航空器和气象服务提供高空实况信息。报告通常包含位置、高度、时间和天气现象等要素。",
+    "source": "FAA Acronyms and Abbreviations — https://www.faa.gov/about/abbreviations"
+  },
+  {
+    "abbreviation": "CPDLC",
+    "full_form": "Controller Pilot Data Link Communications",
+    "meaning": "管制员飞行员数据链通信",
+    "explanation": "管制员与飞行员之间通过数据链交换运行信息和许可的通信方式。",
+    "knowledge": "数据链信息仍需按程序核对和确认；其适用空域、可用服务和通信流程取决于运行环境。",
+    "source": "FAA Abbreviations/Acronyms — https://www.faa.gov/air_traffic/publications/atpubs/aip_html/appendix_3.html"
+  },
+  {
+    "abbreviation": "AGL",
+    "full_form": "Above Ground Level",
+    "meaning": "离地高度",
+    "explanation": "以当地地面或地表为基准的垂直高度。",
+    "knowledge": "AGL 与 MSL（平均海平面高度）采用不同基准面。阅读高度限制时要注意单位和参考基准。",
+    "source": "FAA Acronyms and Abbreviations — https://www.faa.gov/about/abbreviations"
+  },
+  {
+    "abbreviation": "MSL",
+    "full_form": "Mean Sea Level",
+    "meaning": "平均海平面",
+    "explanation": "航空高度表达中常用的垂直参考基准之一。",
+    "knowledge": "高度若以 MSL 表示，是相对于平均海平面的高度；机场标高、离地高度和飞行高度层的基准及换算方式需区分。",
+    "source": "FAA Acronyms and Abbreviations — https://www.faa.gov/about/abbreviations"
+  },
+  {
+    "abbreviation": "ETA",
+    "full_form": "Estimated Time of Arrival",
+    "meaning": "预计到达时间",
+    "explanation": "预计航空器到达某地点或机场的时间。",
+    "knowledge": "ETA 是计划或估算信息，可能随航路、天气和运行情况调整；通话中注意时间基准与地点。",
+    "source": "FAA Aeronautical Information Manual — https://www.faa.gov/air_traffic/publications/atpubs/aim_html/"
+  },
+  {
+    "abbreviation": "ETD",
+    "full_form": "Estimated Time of Departure",
+    "meaning": "预计离场时间",
+    "explanation": "预计航空器从机场或某地点起飞、离开的时间。",
+    "knowledge": "ETD 常用于计划和协调信息；实际离场时间可能因放行、地面运行或天气而变化。",
+    "source": "FAA Aeronautical Information Manual — https://www.faa.gov/air_traffic/publications/atpubs/aim_html/"
+  }
+]
